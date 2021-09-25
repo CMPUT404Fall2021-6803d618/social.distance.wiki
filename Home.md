@@ -1,1 +1,2 @@
-Welcome to the social.distance wiki!
+Front end: React.js & Django
+Backend: Python & Django
