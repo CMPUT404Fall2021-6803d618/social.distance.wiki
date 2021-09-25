@@ -1,6 +1,8 @@
-Front end: React.js & Django
+Frontend: React.js & Django
+* Khang
+* Sang
+* Trung
 
 Backend: Python & Django
-
-* Model
-* UI
+* Lucas
+* Ze 
