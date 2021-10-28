@@ -29,7 +29,11 @@
   my posts
 - [1/2] As an author, other authors cannot modify my public post
 - [1/2] As an author, other authors cannot modify my shared to friends post.
+- [TODO] As a server admin, I want to OPTIONALLY be able allow users to sign up but
+  require my OK to finally be on my server
+  - OPTIONALLY - switch sign up authentication on/off
 
+---------
 
 - [1/2] As an author, posts I create can link to images.
 - [1/2] As an author, posts I create can be images.
@@ -50,9 +54,7 @@
   see the likes.
 - [2/2] As an author, comments on friend posts are private only to me the
   original author.
-- [2/2] As a server admin, I want to OPTIONALLY be able allow users to sign up but
-  require my OK to finally be on my server
-  - OPTIONALLY - switch sign up authentication on/off
+
 - [?/2] As a server admin, I don't want to do heavy setup to get the
   posts of my author's friends.
 - [?/2] As an author, my server will know about my friends
